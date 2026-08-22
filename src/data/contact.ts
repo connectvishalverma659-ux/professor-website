@@ -3,7 +3,7 @@ import { Contact } from "@/types/contact";
 export const contact: Contact = {
   name: "Akash Kaithal",
 
-  designation: "Assistantdd Professor",
+  designation: "Assistant Professor",
 
   department: "Chemistry",
 

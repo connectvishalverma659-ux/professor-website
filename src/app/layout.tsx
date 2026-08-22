@@ -33,8 +33,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Professor Academic Website",
-  description: "Academic Website",
+  title: "Akash Kaitha",
+  description: "CathLab-Green Chemistry Catalysis Lab",
 };
 
 export default function RootLayout({
