@@ -11,7 +11,7 @@ export default function TeamPage() {
         description="Current students and research team members."
       />
 
-      <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="wt-10 grid md:grid-cols-1 gap-6">
 
         {students.map((student) => (
           <StudentCard

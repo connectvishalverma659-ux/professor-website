@@ -11,13 +11,12 @@ export const contact: Contact = {
 
   phone: "+91(0)1332285699 (Office)",
 
-  officeAddress: "Room 302, CS Building",
+  officeAddress: " Room 603, Department of Chemistry",
 
   departmentAddress:
     "Indian Institute of Technology Roorkee, Roorkee, Uttarakhand, India",
 
   officeHours:
-    "Monday–Friday, 2:00 PM – 4:00 PM",
-    
-  profileImage: "/images/Professor Image/ProfessorProfileImage2.png",
+    "Monday–Friday, 2:00 PM – 4:00 PM",     
+  profileImage: "/images/Professor Image/ProfessorProfileImage3.png",
 };

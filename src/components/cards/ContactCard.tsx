@@ -48,12 +48,12 @@ export default function ContactCard({
         <strong>Department Address:</strong>{" "}
         {contact.departmentAddress}
       </p>
-
+{/*
       <p className="px-1">
         <strong>Office Hours:</strong>{" "}
         {contact.officeHours}
       </p>
-
+*/}
     </div>
   );
 }

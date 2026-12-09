@@ -4,4 +4,6 @@ export type Student = {
   topic: string;
   degree: string;
   year: string;
+  Bio: string;
+  profileImage: string;
 };

@@ -20,8 +20,13 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="relative z-50 w-full border-b bg-white">
-      
+
+
+    
+    <nav className="sticky top-0 z-50 w-full border-b bg-white shadow-sm">
+     {/* nav className="relative z-50 w-full border-b bg-white" */} 
+
+
       {/* Main Navbar */}
       <div className="mx-auto max-w-7xl px-6 py-4">
         

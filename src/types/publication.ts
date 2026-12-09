@@ -1,6 +1,7 @@
 export type Publication = {
   title: string;
-  year: string;
+  Names: string;
+  Other: string;
   journal: string;
   link: string;
 };

@@ -14,12 +14,16 @@ export default function PublicationCard({
         {publication.title}
       </h3>
 
-      <p className="px-2 text-gray-600 mb-4">
-        <strong>Date:</strong> {publication.year}
-      </p>
 
-      <p className="px-2 text-gray-600 mb-2">
-        <strong>Journal:</strong> {publication.journal}
+     <p className="px-2 mb-3 text-base font-semibold">
+     <strong className="not-italic text-black">A. Kaithal, </strong>{publication.Names}
+      <span className="font-[var(--font-playfair)] text-blue-800 italic font-normal tracking-normal">
+         {publication.Other}
+      </span>
+     </p>
+  
+     <p className="px-2 text-gray-600 mb-2 ">
+        <strong>Abstract :</strong> {publication.journal}
       </p>
       
       <a

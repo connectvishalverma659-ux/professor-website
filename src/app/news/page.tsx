@@ -7,8 +7,8 @@ export default function NewsPage() {
     <div className="max-w-6xl mx-auto px-6 py-12">
 
       <PageHeader
-        title="Available Soon"
-        description="Current News."
+        title="Current News"
+        description="Stay updated with the latest news and announcements."
       />
 
       <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">

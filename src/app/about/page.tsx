@@ -19,7 +19,7 @@ export default function AboutPage() {
           <img
             src={contact.profileImage}
             alt={contact.name}
-            className="w-64 h-64 object-cover rounded-lg"
+            className="w-64  object-cover rounded-lg"
             style={{
               backgroundAttachment: "fixed",
             backgroundPosition: "center",
@@ -27,14 +27,13 @@ export default function AboutPage() {
           /> 
         </div>
 
-        {/* Details Section */}
+         {/* proff name & bio*/}
         <div className="md:col-span-2">
-
           <h2 className="font-[var(--font-playfair)] text-2xl font-semibold mb-4">
             {contact.name}
           </h2>
 
-          <p className="mb-6 text-gray-700 rounded-lg p-6 text-justify">
+          <p className="mb-6 text-gray-700 rounded-lg text-justify">
             Dr. Akash Kaithal was born in Kanpur, India. He obtained his Integrated M.Sc. degree from the
 National Institute of Science Education and Research (NISER), Bhubaneswar, India, where he carried
 out his master&#39;s thesis under the supervision of Prof. Chidambaram Gunanathan. He received his
@@ -57,8 +56,20 @@ organometallic chemistry, and the sustainable conversion of renewable feedstocks
 value-added chemicals.
           </p>
 
-          <div className="space-y-4">
+        </div>
 
+          
+        </div>
+
+
+        {/* Details Section */}
+        
+
+
+          <div className="space-y-4"> 
+         
+
+          
             <div>
               <h3 className="font-[var(--font-playfair)] font-semibold">
                 Designation
@@ -67,14 +78,14 @@ value-added chemicals.
             </div>
 
             <div>
-              <h3 className="font-[var(--font-playfair)]font-semibold">
+              <h3 className="font-[var(--font-playfair)] font-semibold">
                 Department
               </h3>
               <p>{contact.department}</p>
             </div>
 
             <div>
-              <h3 className="font-[var(--font-playfair)]font-semibold">
+              <h3 className="font-[var(--font-playfair)] font-semibold">
                 Research Interests
               </h3>
               <p>
@@ -96,9 +107,9 @@ value-added chemicals.
 
           </div>
 
-        </div>
+        
 
-      </div>
+      
 
       <div className="my-12 h-[3px] w-full rounded-full bg-gray-300 shadow-[0_2px_0_rgba(255,255,255,0.8),0_-1px_0_rgba(0,0,0,0.15)]" />
 
@@ -109,7 +120,7 @@ value-added chemicals.
           Academic Journey
         </h2>
 
-        <div className="rounded-lg p-6 rounded-lg p-6 text-justify">
+        <div className="rounded-lg rounded-lg text-justify">
   <div className="mb-4">
     <span className="font-bold">December 2024 – Present:</span>{" "}
     Assistant Professor, Department of Chemistry, Indian Institute of Technology (IIT) Roorkee, India
@@ -167,7 +178,7 @@ value-added chemicals.
           Professional Achievements
         </h2>
 
-        <ul className="list-disc pl-6 space-y-2">
+        <ul className="list-disc pl-4 space-y-2">
           <li>"Chinese-German Chemical Association (CGCA)" Young Researchers Award 2021 
 (1st position out of three finalist) </li>
           <li>Borchers-Plakette" Doctor of Philosophy (Ph.D.) award 2021 from RWTH Aachen University</li>
@@ -197,7 +208,7 @@ of Science (M.Sc.). (Jun 2011 – Jun 2016)</li>
             target="_blank"
             rel="noopener noreferrer"
           >
-          <button className="px-6 py-3 font-bold rounded-lg hover:opacity-50">
+          <button className="px-1 py-3 font-bold rounded-lg hover:opacity-50">
             ORCID
           </button>
           </a>
@@ -207,7 +218,7 @@ of Science (M.Sc.). (Jun 2011 – Jun 2016)</li>
             target="_blank"
             rel="noopener noreferrer"
           >
-          <button className="px-6 py-3 font-bold rounded-lg hover:opacity-50">
+          <button className="px-1 py-3 font-bold rounded-lg hover:opacity-50">
             Google Scholar Profile
           </button>
           </a>
@@ -217,12 +228,12 @@ of Science (M.Sc.). (Jun 2011 – Jun 2016)</li>
             target="_blank"
             rel="noopener noreferrer"
           >
-          <button className="px-6 py-3 font-bold rounded-lg hover:opacity-50">
+          <button className="px-1 py-3 font-bold rounded-lg hover:opacity-50">
             LinkedIn
           </button>
           </a>
 
-         {/*} <button className="px-6 py-3 font-bold rounded-lg hover:opacity-50">
+         {/*} <button className="px-4 py-3 font-bold rounded-lg hover:opacity-50">
             Download CV
           </button>
           */}

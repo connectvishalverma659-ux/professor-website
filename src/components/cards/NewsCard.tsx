@@ -14,7 +14,7 @@ return ( <div className="overflow-hidden rounded-lg shadow-md hover:shadow-lg tr
   </h3>
 
   <p className="font-[var(--font-inter)] px-2 text-sm text-gray-500 mb-3">
-    {news.category} • {news.date}
+    {news.category} {news.date}
   </p>
 
   <p className="font-[var(--font-inter)] px-2 text-gray-700">

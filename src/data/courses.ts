@@ -17,7 +17,7 @@ export const courses: Course[] = [
     institute: " IIT Roorkee",
   },
    {
-    code: "CYC-516",
+    code: "CYC-516", 
     name: "Strategies in Organic Synthesis (previous)",
     institute: "IIT(ISM) Dhanbad",
   },

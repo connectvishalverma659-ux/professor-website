@@ -11,4 +11,4 @@ export type Contact = {
   officeHours: string;
 
   profileImage: string;
-}
+} 

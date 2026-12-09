@@ -33,7 +33,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Akash Kaitha",
+  title: "Akash Kaithal",
   description: "CathLab-Green Chemistry Catalysis Lab",
 };
 
