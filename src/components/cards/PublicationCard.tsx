@@ -8,7 +8,7 @@ export default function PublicationCard({
   publication,
 }: PublicationCardProps) {
   return (
-    <div className="overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 backdrop-blur-sm">
+    <div className="p-6 overflow-hidden rounded-lg shadow-md hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#E6EFFB]  backdrop-blur-sm">
 
       <h3 className="px-2 text-xl font-semibold mb-3">
         {publication.title}
@@ -19,6 +19,15 @@ export default function PublicationCard({
      <strong className="not-italic text-black">A. Kaithal, </strong>{publication.Names}
       <span className="font-[var(--font-playfair)] text-blue-800 italic font-normal tracking-normal">
          {publication.Other}
+      </span>
+      <span className="font-[var(--font-playfair)] text-blue-800 font-bold tracking-normal">
+         {publication.year}
+      </span>
+      <span className="font-[var(--font-playfair)] text-blue-800 italic font-normal tracking-normal">
+         {publication.other2}
+      </span>
+      <span className="font-[var(--font-playfair)] text-blue-800 font-normal tracking-normal">
+         {publication.page}
       </span>
      </p>
   

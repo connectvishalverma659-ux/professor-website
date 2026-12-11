@@ -8,7 +8,7 @@ export default function PositionCard({
   position,
 }: PositionCardProps) {
   return (
-    <div className="overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 backdrop-blur-sm">
+    <div className="p-6 overflow-hidden rounded-lg shadow-md hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#E6EFFB]  backdrop-blur-sm">
       <h3 className="text-xl font-semibold mb-3">
         {position.title}
       </h3>

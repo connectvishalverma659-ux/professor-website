@@ -121,6 +121,11 @@ value-added chemicals.
         </h2>
 
         <div className="rounded-lg rounded-lg text-justify">
+
+   <div className="mb-4">
+    <span className="font-bold">December 2026 – Present:</span>{" "}
+    Head, Max Planck Partner Group, Max Planck Institute for Chemical Energy Conversion (MPI-CEC), hosted at the Indian Institute of Technology (IIT) Roorkee, India
+  </div>       
   <div className="mb-4">
     <span className="font-bold">December 2024 – Present:</span>{" "}
     Assistant Professor, Department of Chemistry, Indian Institute of Technology (IIT) Roorkee, India
@@ -167,6 +172,7 @@ value-added chemicals.
     <br />
     Thesis Supervisor: Prof. Chidambaram Gunanathan
   </div>
+  
 </div>
       </section>
 
@@ -179,6 +185,7 @@ value-added chemicals.
         </h2>
 
         <ul className="list-disc pl-4 space-y-2">
+          <li>Appointed as Head of the Max Planck Partner Group at the Max Planck Institute for Chemical Energy Conversion (MPI-CEC), hosted at the Indian Institute of Technology (IIT) Roorkee, India (2026)</li>
           <li>"Chinese-German Chemical Association (CGCA)" Young Researchers Award 2021 
 (1st position out of three finalist) </li>
           <li>Borchers-Plakette" Doctor of Philosophy (Ph.D.) award 2021 from RWTH Aachen University</li>

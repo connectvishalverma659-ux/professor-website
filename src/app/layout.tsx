@@ -69,7 +69,7 @@ export default function RootLayout({
         <Navbar />
 
         <main className="flex-1">
-  <div
+  {/*<div
     className="min-h-full"
     style={{
       backgroundImage:
@@ -81,7 +81,8 @@ export default function RootLayout({
     }}
   >
     {children}
-  </div>
+  </div> */}
+  <div className="min-h-screen w-full bg-[#E1ECF6]">{children}</div>
 </main>
 
         <Footer />

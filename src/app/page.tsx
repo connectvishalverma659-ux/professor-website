@@ -15,12 +15,14 @@ export default function Home() {
     const featuredNews = newss.slice(0, 3);
   return (
       
-    <div className="">
+    <main className="snap-y snap-mandatory">
+
+
 
       {/* Hero Section */}
 
-     <div className="min-h-screen"
-     style={{
+     <div  className="min-h-screen snap-start snap-always"
+  style={{
     backgroundImage: "url('/images/backgrounds/herosection background 1.png')",
     backgroundSize: "cover",
     backgroundPosition: "center",
@@ -34,15 +36,15 @@ export default function Home() {
             
                 <section className="relative py-0 text-right min-h-[500px]">
 
-                    <h1 className="font-[var(--font-playfair)] text-5xl font-bold leading-tight md:text-6xl lg:text-7xl whitespace-pre-line">
+                    <h1 className="font-[var(--font-playfair)] text-5xl text-[#0F223E] font-bold leading-tight md:text-6xl lg:text-7xl whitespace-pre-line">
                        {homeData.heroTitle}  
                      </h1>
 
-                    <h2 className="font-[var(--font-playfair)] text-2xl font-bold leading-tight md:text-3xl lg:text-4xl whitespace-pre-line">
+                    <h2 className="font-[var(--font-playfair)] text-[#39639C] text-2xl font-bold leading-tight md:text-3xl lg:text-4xl whitespace-pre-line">
                        {homeData.heroTitle2}  
                      </h2>
 
-                   <p className="py-10 font-[var(--font-inter)] text-lg leading-8 md:text-xl whitespace-pre-line">
+                   <p className="py-10 font-[var(--font-inter)] text-[#222C42] text-lg leading-8 md:text-xl whitespace-pre-line">
                       {homeData.heroDescription}
                   </p>
 
@@ -69,13 +71,18 @@ export default function Home() {
              
 
       </section>
+     
+      </div> 
+                  
 
       </div> 
-                  <div className="my-12 h-[3px] w-full rounded-full bg-gray-300 shadow-[0_2px_0_rgba(255,255,255,0.8),0_-1px_0_rgba(0,0,0,0.15)]" />
 
-      </div> 
+      <div className=" h-[3px] w-full rounded-full bg-gray-300 shadow-[0_2px_0_rgba(255,255,255,0.8),0_-1px_0_rgba(0,0,0,0.15)]" />
+      
 
-<div className="max-w-7xl mx-auto px-6 py-12">
+<div className="min-h-screen snap-start snap-always flex items-center ">
+
+  <div className="max-w-7xl mx-auto px-6 py-12 w-full">
       {/* Research Highlights */}
       
       <section className="py-16">
@@ -108,7 +115,16 @@ export default function Home() {
       
           </section>
 
+         </div>
+
+      </div> 
+
           <div className="my-12 h-[3px] w-full rounded-full bg-gray-300 shadow-[0_2px_0_rgba(255,255,255,0.8),0_-1px_0_rgba(0,0,0,0.15)]" />
+
+
+      <div className="min-h-screen snap-start snap-always flex items-center">
+
+          <div className="max-w-7xl mx-auto px-6 py-12 w-full">
 
       {/* Latest News */}
       <section className="py-12">
@@ -138,10 +154,14 @@ export default function Home() {
 
       </div>
       </section>
+      </div>
+        </div>
 
       <div className="my-12 h-[3px] w-full rounded-full bg-gray-300 shadow-[0_2px_0_rgba(255,255,255,0.8),0_-1px_0_rgba(0,0,0,0.15)]" />
 
+   <div className="min-h-screen snap-start snap-always flex items-center">
 
+     <div className="max-w-7xl mx-auto px-6 py-12 w-full">
   {/* Query Form + Open Positions */}
   <section className="py-12">
 
@@ -193,7 +213,10 @@ export default function Home() {
     </div>
 
   </section>
+  </div>
+
+
 </div>
-</div>
+</main>
   );
 }

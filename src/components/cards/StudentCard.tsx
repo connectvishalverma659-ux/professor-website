@@ -7,16 +7,16 @@ export default function StudentCard({
   student,
 }: StudentCardProps) {
   return (
-    <div className="overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 backdrop-blur-sm">
+    <div className="p-6 overflow-hidden rounded-lg shadow-md hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#E6EFFB]  backdrop-blur-sm">
 
            <div className=" grid md:grid-cols-7 gap-10">
 
             {/* Photo Section */}
-                    <div className="py-1  ">
+                    <div className="py-1 md:col-span-2">
                       <img
                         src={student.profileImage}
                         alt={student.name}
-                        className="w-24 h-32 object-cover rounded-lg"
+                        className=" object-cover rounded-lg"  
                         style={{
                           backgroundAttachment: "fixed",
                         backgroundPosition: "center",
@@ -41,13 +41,18 @@ export default function StudentCard({
            <p>
              <strong>Year:</strong> {student.year}
             </p>
+
+            <p>
+        <strong>Bio:</strong> {student.Bio}
+             </p>
+
+
          </div>
+
     
     </div>
 
-      <p>
-        <strong>Bio:</strong> {student.Bio}
-      </p>
+      
     </div>
   );
 }
