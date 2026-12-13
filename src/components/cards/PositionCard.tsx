@@ -27,7 +27,7 @@ export default function PositionCard({
 
       <a
         href={`mailto:${position.applyEmail}`}
-        className="text-blue-600 underline"
+        className="w-20 h-7 flex items-center text-xs justify-center hover:text-gray-300 text-[#F7F8F9] overflow-hidden rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#1A2E4A]  backdrop-blur-sm"
       >
         Apply Now
       </a>

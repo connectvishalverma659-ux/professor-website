@@ -53,14 +53,15 @@ export default function Home() {
 
                     <a
                           href="/research"
-                             className="px-6 py-3 font-bold rounded-lg hover:opacity-50"
+                             className="w-30 h-11 flex items-center justify-center hover:text-gray-300 text-[#F7F8F9] overflow-hidden rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#1A2E4A]  backdrop-blur-sm"
                           >
                            Research
                     </a>
 
                     <a
                        href="/publications"
-                      className="px-6 py-3 font-bold rounded-lg hover:opacity-50"
+                       className="w-30 h-11 flex items-center justify-center hover:text-gray-300 text-[#F7F8F9] overflow-hidden rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#1A2E4A]  backdrop-blur-sm"
+                      // className="px-6 py-3 font-bold  rounded-lg hover:opacity-50" */}
                          >
                       Publications
                      </a>
@@ -82,10 +83,10 @@ export default function Home() {
 
 <div className="min-h-screen snap-start snap-always flex items-center ">
 
-  <div className="max-w-7xl mx-auto px-6 py-12 w-full">
+  <div className="max-w-7xl mx-auto px-6 py-6 w-full">
       {/* Research Highlights */}
       
-      <section className="py-16">
+      <section className="mt-16">
       
             <div className="flex justify-between items-center mb-8">
       
@@ -95,9 +96,9 @@ export default function Home() {
       
               <a
                 href="/research"
-                className="px-6 py-3 font-bold rounded-lg hover:opacity-50"
+                className="w-20 h-7 flex items-center text-xs justify-center hover:text-gray-300 text-[#F7F8F9] overflow-hidden rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#1A2E4A]  backdrop-blur-sm"
               >
-                View All →
+                View All
               </a>
       
             </div>
@@ -136,9 +137,9 @@ export default function Home() {
 
         <a
           href="/news"
-          className="px-6 py-3 font-bold rounded-lg hover:opacity-50"
+          className="w-20 h-7 flex items-center text-xs justify-center hover:text-gray-300 text-[#F7F8F9] overflow-hidden rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#1A2E4A]  backdrop-blur-sm"
         >
-          View All →
+          View All
         </a>
 
       </div>
@@ -181,16 +182,11 @@ export default function Home() {
             Open Positions
           </h2>
 
-          <a
-            href="/positions"
-            className="px-4 py-2 font-bold transition hover:opacity-50"
-          >
-            View Details →
-          </a>
+
 
         </div>
 
-        <div className="w-full rounded-lg p-6 shadow-md backdrop-blur-sm transition-shadow duration-300 hover:shadow-lg">
+        <div className="p-6 overflow-hidden rounded-lg shadow-md hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#E6EFFB]  backdrop-blur-sm">
 
           <div className="space-y-4">
 
@@ -205,10 +201,24 @@ export default function Home() {
             ))}
 
           </div>
+     
 
         </div>
+         <div className="py-6">
+
+                        <a
+            href="/positions"
+            className="w-20 h-7 flex items-center text-xs justify-center hover:text-gray-300 text-[#F7F8F9] overflow-hidden rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#1A2E4A]  backdrop-blur-sm"
+          >
+            View Details
+          </a>
+          </div>
+
+
 
       </div>
+
+
 
     </div>
 

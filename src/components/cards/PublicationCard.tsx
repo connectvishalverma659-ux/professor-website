@@ -21,7 +21,7 @@ export default function PublicationCard({
          {publication.Other}
       </span>
       <span className="font-[var(--font-playfair)] text-blue-800 font-bold tracking-normal">
-         {publication.year}
+         {publication.year}{", "}
       </span>
       <span className="font-[var(--font-playfair)] text-blue-800 italic font-normal tracking-normal">
          {publication.other2}
@@ -41,7 +41,7 @@ export default function PublicationCard({
             rel="noopener noreferrer"
         className="text-blue-600 "
       >
-          <button className="px-6 py-3 font-bold rounded-lg hover:opacity-50">
+          <button className="w-30 h-7 flex items-center text-xs justify-center hover:text-gray-300 text-[#F7F8F9] overflow-hidden rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#1A2E4A]  backdrop-blur-sm">
             View Publication
           </button>
         

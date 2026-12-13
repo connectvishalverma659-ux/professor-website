@@ -215,7 +215,7 @@ of Science (M.Sc.). (Jun 2011 – Jun 2016)</li>
             target="_blank"
             rel="noopener noreferrer"
           >
-          <button className="px-1 py-3 font-bold rounded-lg hover:opacity-50">
+          <button className="w-30 h-11 flex items-center justify-center hover:text-gray-300 text-[#F7F8F9] overflow-hidden rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#1A2E4A]  backdrop-blur-sm">
             ORCID
           </button>
           </a>
@@ -225,7 +225,7 @@ of Science (M.Sc.). (Jun 2011 – Jun 2016)</li>
             target="_blank"
             rel="noopener noreferrer"
           >
-          <button className="px-1 py-3 font-bold rounded-lg hover:opacity-50">
+          <button className="w-50 h-11 flex items-center justify-center hover:text-gray-300 text-[#F7F8F9] overflow-hidden rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#1A2E4A]  backdrop-blur-sm">
             Google Scholar Profile
           </button>
           </a>
@@ -235,7 +235,7 @@ of Science (M.Sc.). (Jun 2011 – Jun 2016)</li>
             target="_blank"
             rel="noopener noreferrer"
           >
-          <button className="px-1 py-3 font-bold rounded-lg hover:opacity-50">
+          <button className="w-30 h-11 flex items-center justify-center hover:text-gray-300 text-[#F7F8F9] overflow-hidden rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#1A2E4A]  backdrop-blur-sm">
             LinkedIn
           </button>
           </a>

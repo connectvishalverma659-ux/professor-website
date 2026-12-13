@@ -16,7 +16,7 @@ export default function QueryForm() {
       </div>
 
       {/* Form */}
-      <form className="rounded-lg p-6 shadow-md backdrop-blur-sm transition-shadow duration-300 hover:shadow-lg">
+      <form className="p-6 overflow-hidden rounded-lg shadow-md hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#E6EFFB]  backdrop-blur-sm">
 <div className="grid grid-cols-2 gap-4">
         {/* Name */}
         <div className="mb-5">
@@ -33,7 +33,7 @@ export default function QueryForm() {
             type="text"
             required
             placeholder="Enter your name"
-            className="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+            className="w-full bg-white rounded-lg border border-gray-300 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
           />
         </div>
 
@@ -52,7 +52,7 @@ export default function QueryForm() {
             type="tel"
             required
             placeholder="Enter your contact number"
-            className="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+            className="w-full bg-white rounded-lg border border-gray-300 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
           />
         </div>
 </div>
@@ -71,10 +71,10 @@ export default function QueryForm() {
             type="text"
             required
             placeholder="Enter subject"
-            className="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+            className="w-full bg-white rounded-lg border border-gray-300 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
           />
         </div>
-
+ 
         {/* Query */}
         <div className="mb-6">
           <label
@@ -90,14 +90,14 @@ export default function QueryForm() {
             required
             rows={5}
             placeholder="Enter your query..."
-            className="w-full resize-none rounded-lg border border-gray-300 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+            className="w-full bg-white resize-none rounded-lg border border-gray-300 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
           />
         </div>
 
         {/* Submit Button */}
         <button
           type="submit"
-          className="rounded-lg px-6 py-3 font-semibold transition hover:opacity-80"
+          className="w-20 h-7 flex items-center text-xs justify-center hover:text-gray-300 text-[#F7F8F9] overflow-hidden rounded-lg shadow-[0_4px_12px_rgba(0,0,0,0.25)] hover:shadow-[0_15px_30px_rgba(26,46,74,0.20)] transition-shadow duration-300 bg-[#1A2E4A]  backdrop-blur-sm"
         >
           Send Query
         </button>
