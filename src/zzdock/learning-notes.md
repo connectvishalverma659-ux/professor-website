@@ -26,3 +26,5 @@ React Architecture Notes
 | Render one student         | StudentCard.tsx         |
 | Render one publication     | PublicationCard.tsx     |
 | Render one position        | PositionCard.tsx        |
+
+
